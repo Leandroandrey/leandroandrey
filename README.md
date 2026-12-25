@@ -8,7 +8,7 @@ Sou formado em Análise e Desenvolvimento de Sistemas, com pós em Desenvolvimen
 
 <a href="https://portfolio.leandro-andrey81.workers.dev/#trajetoria"><img src="img/trajetoria.png" width="49%" alt="Trajetória: como eu cheguei aqui"></a> <a href="https://portfolio.leandro-andrey81.workers.dev/#projetos"><img src="img/projetos.png" width="49%" alt="Projetos: o que eu construí"></a>
 <a href="https://macmonstro.pages.dev"><img src="img/mac-monstro.png" width="49%" alt="Mac Monstro: sistema de pedidos e gestão de uma hamburgueria, no ar"></a> <a href="https://github.com/Leandroandrey/surf-run"><img src="img/surf-run.png" width="49%" alt="Surf Run: meu jogo no Roblox, com o código aberto"></a>
-<a href="https://portfolio.leandro-andrey81.workers.dev/#contato"><img src="img/contato-largo.png" width="99%" alt="Vamos conversar: contato"></a>
+<a href="https://www.roblox.com/games/130927804276051"><img src="img/guardioes.png" width="49%" alt="Guardiões da Floresta: meu jogo de fazendinha no Roblox"></a> <a href="https://portfolio.leandro-andrey81.workers.dev/#contato"><img src="img/contato-par.png" width="49%" alt="Vamos conversar: contato"></a>
 
 <img src="img/inventario.png" width="100%" alt="Meu inventário: C#, .NET 10, ASP.NET Core, SignalR, Angular, React, TypeScript, Tailwind, PostgreSQL, SQL Server, .NET MAUI, Playwright, Docker, Linux, Cloudflare e Claude Code">
 
@@ -16,6 +16,7 @@ Sou formado em Análise e Desenvolvimento de Sistemas, com pós em Desenvolvimen
 
 - **[portfolio](https://github.com/Leandroandrey/portfolio)**: o código do site em formato de jogo, em React, TypeScript e GSAP.
 - **[surf-run](https://github.com/Leandroandrey/surf-run)**: corrida infinita para Roblox, em Luau, com o recorde conferido no servidor.
+- **[Guardiões da Floresta](https://www.roblox.com/games/130927804276051)**: fazendinha para crianças no Roblox, com bichinhos ajudantes, seis mapas e chefões. Dá pra jogar; o código é fechado.
 - **[Mac Monstro](https://macmonstro.pages.dev)**: sistema de pedidos e gestão que fiz para uma hamburgueria. Dá pra navegar no cardápio; o código é fechado porque a loja está funcionando.
 
 O que eu faço no trabalho fica em repositório fechado. No portfólio eu conto o que dá pra contar de cada projeto.
