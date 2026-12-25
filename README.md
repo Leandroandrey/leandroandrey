@@ -25,7 +25,7 @@ Sou formado em Análise e Desenvolvimento de Sistemas, com pós em Desenvolvimen
 
 - **[portfolio](https://github.com/Leandroandrey/portfolio)**: o código do site acima, em React, TypeScript e GSAP, com versões em português, inglês e espanhol.
 
-O que eu faço no trabalho fica em repositório fechado. No portfólio eu conto o que dá pra contar de cada projeto. Os repositórios de 2022 a 2024 são de quando eu estava aprendendo.
+O que eu faço no trabalho fica em repositório fechado. No portfólio eu conto o que dá pra contar de cada projeto.
 
 ### Contato
 
